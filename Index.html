@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIMBEL KAMI - Korps Anak Millenial Indonesia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; background-color: #000; color: #fff; }
+        .font-heading { font-family: 'Archivo Black', sans-serif; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1573497620053-ea5300f94f21?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        .admin-only { display: none; }
+        body.is-admin .admin-only { display: block !important; }
+        input, select, textarea { color: #000 !important; }
+    </style>
+</head>
+<body class="overflow-x-hidden bg-slate-50 text-slate-900">
+
+    <!-- Navigasi -->
+    <nav class="bg-white border-b-4 border-red-700 sticky top-0 z-50 shadow-xl">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-red-700 p-2 rounded-full text-white shadow-lg">
+                    <i class="fas fa-shield-alt fa-lg"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-black text-red-700 uppercase tracking-tighter">BIMBEL <span class="text-black">KAMI</span></h1>
+                    <p class="text-[9px] font-bold text-gray-400 tracking-widest uppercase leading-none">Kelapa Dua Depok</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3">
+                <button onclick="document.getElementById('loginModal').classList.remove('hidden')" class="text-gray-300 hover:text-red-700 transition">
+                    <i class="fas fa-user-lock"></i>
+                </button>
+                <a href="#daftar" class="bg-red-700 text-white px-5 py-2 rounded-full font-black uppercase text-[10px] md:text-xs hover:bg-black transition shadow-lg">DAFTAR</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-white py-20 px-4 text-center border-b-8 border-yellow-500">
+        <div class="container mx-auto">
+            <h2 class="text-yellow-400 font-bold text-sm md:text-xl tracking-[0.2em] uppercase mb-2">KORPS ANAK MILLENIAL INDONESIA</h2>
+            <h1 class="font-heading text-4xl md:text-8xl italic uppercase mb-6 tracking-tighter">BIMBEL <span class="text-red-600">KAMI</span></h1>
+            
+            <div class="inline-block bg-white text-black p-5 md:p-8 rounded-3xl shadow-2xl border-4 border-red-700 mb-8 transform -rotate-1">
+                <p class="text-[10px] font-black uppercase tracking-widest text-red-600">WAKTU PELATIHAN</p>
+                <p class="text-4xl md:text-7xl font-black uppercase leading-none">8 BULAN</p>
+                <p class="text-[10px] font-bold text-gray-500 mt-1">AGUSTUS - MARET</p>
+            </div>
+            
+            <p class="text-md md:text-xl font-bold max-w-2xl mx-auto uppercase tracking-widest text-gray-300 mb-8">Persiapan Masuk TNI, POLRI, & KEDINASAN</p>
+            <a href="#daftar" class="inline-block bg-red-700 hover:bg-white hover:text-red-700 text-white px-10 py-4 rounded-2xl font-black uppercase transition-all transform hover:scale-105 shadow-2xl animate-bounce">
+                Gabung Sekarang <i class="fas fa-chevron-right ml-2"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Info Program (Sesuai Brosur) -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Pelatihan Khusus -->
+                <div class="bg-slate-50 p-8 rounded-3xl shadow-lg border-l-8 border-red-700">
+                    <h3 class="text-xl font-black uppercase italic mb-6 text-red-700">PELATIHAN KHUSUS</h3>
+                    <ul class="space-y-3 font-bold text-slate-700">
+                        <li class="flex items-center"><i class="fas fa-check-square text-red-600 mr-3"></i> AKPOL / AKMIL</li>
+                        <li class="flex items-center"><i class="fas fa-check-square text-red-600 mr-3"></i> SIPSS / KARIER PERWIRA</li>
+                        <li class="flex items-center"><i class="fas fa-check-square text-red-600 mr-3"></i> BINTARA (POLRI/TNI)</li>
+                        <li class="flex items-center"><i class="fas fa-check-square text-red-600 mr-3"></i> TAMTAMA</li>
+                        <li class="flex items-center"><i class="fas fa-check-square text-red-600 mr-3"></i> SEKOLAH KEDINASAN</li>
+                    </ul>
+                </div>
+
+                <!-- Materi Kesamaptaan -->
+                <div class="bg-slate-900 p-8 rounded-3xl shadow-lg border-l-8 border-yellow-500 text-white">
+                    <h3 class="text-xl font-black uppercase italic mb-6 text-yellow-500">MATERI KESAMAPTAAN</h3>
+                    <div class="grid grid-cols-2 gap-4 font-bold text-sm">
+                        <p><i class="fas fa-running text-red-500 mr-2"></i> LARI</p>
+                        <p><i class="fas fa-child text-red-500 mr-2"></i> PULL UP</p>
+                        <p><i class="fas fa-dumbbell text-red-500 mr-2"></i> PUSH UP</p>
+                        <p><i class="fas fa-bolt text-red-500 mr-2"></i> SHUTTLE RUN</p>
+                        <p><i class="fas fa-swimmer text-red-500 mr-2"></i> RENANG</p>
+                        <p><i class="fas fa-user-check text-red-500 mr-2"></i> SIT UP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="py-12 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-black uppercase italic text-black tracking-tighter border-b-4 border-red-700 pb-1">GALERI KEGIATAN</h2>
+                <div class="admin-only">
+                    <button onclick="document.getElementById('uploadFile').click()" class="bg-red-700 text-white px-3 py-1 rounded-lg font-bold text-[10px]">
+                        <i class="fas fa-plus mr-1"></i> UPLOAD
+                    </button>
+                    <input type="file" id="uploadFile" class="hidden" accept="image/*" onchange="previewImage(event)">
+                </div>
+            </div>
+
+            <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div class="relative aspect-square overflow-hidden rounded-xl shadow-md bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?q=80&w=800" class="w-full h-full object-cover">
+                </div>
+                <div class="relative aspect-square overflow-hidden rounded-xl shadow-md bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb28f74b671?q=80&w=800" class="w-full h-full object-cover">
+                </div>
+                <div class="relative aspect-square overflow-hidden rounded-xl shadow-md bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1590402444816-a118f09f130b?q=80&w=800" class="w-full h-full object-cover">
+                </div>
+                <div class="relative aspect-square overflow-hidden rounded-xl shadow-md bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Pendaftaran -->
+    <section id="daftar" class="py-16 bg-white border-t-4 border-slate-200">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden border-2 border-red-700">
+                <div class="bg-red-700 p-6 text-white text-center">
+                    <h2 class="text-2xl font-black uppercase italic">Daftar Sekarang</h2>
+                    <p class="text-[10px] uppercase tracking-widest mt-1 opacity-80">Verifikasi Data Via WhatsApp Admin</p>
+                </div>
+                
+                <form class="p-6 md:p-10 space-y-5 text-slate-900" onsubmit="handlePendaftaran(event)">
+                    <input type="text" id="reg-nama" placeholder="Nama Lengkap" class="w-full p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition" required>
+                    <input type="text" id="reg-ttl" placeholder="Tempat, Tanggal Lahir" class="w-full p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition" required>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="number" id="reg-tinggi" placeholder="Tinggi (cm)" class="p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition" required>
+                        <input type="number" id="reg-berat" placeholder="Berat (kg)" class="p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition" required>
+                    </div>
+                    
+                    <input type="tel" id="reg-hp" placeholder="Nomor WhatsApp" class="w-full p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition" required>
+                    
+                    <select id="reg-program" class="w-full p-4 bg-gray-50 border-2 border-gray-100 rounded-xl font-bold outline-none focus:border-red-700 transition cursor-pointer">
+                        <option value="">Pilih Program Pelatihan...</option>
+                        <option value="AKPOL / AKMIL">AKPOL / AKMIL</option>
+                        <option value="BINTARA">BINTARA</option>
+                        <option value="TAMTAMA">TAMTAMA</option>
+                        <option value="SEKOLAH KEDINASAN">SEKOLAH KEDINASAN</option>
+                    </select>
+
+                    <button type="submit" class="w-full bg-red-700 text-white p-5 rounded-2xl font-black uppercase text-lg hover:bg-black transition shadow-xl flex items-center justify-center transform active:scale-95">
+                        <i class="fab fa-whatsapp mr-3 text-2xl"></i> KIRIM DATA PENDAFTARAN
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Login Admin -->
+    <div id="loginModal" class="fixed inset-0 bg-black/80 z-[100] hidden flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white p-8 rounded-3xl w-full max-w-sm text-center shadow-2xl">
+            <h3 class="text-xl font-black text-red-700 mb-6 uppercase italic">Akses Pengurus</h3>
+            <input type="password" id="adminCode" class="w-full p-4 bg-gray-100 rounded-xl mb-4 text-center font-black tracking-widest outline-none border-2 border-transparent focus:border-red-700" placeholder="KODE RAHASIA">
+            <button onclick="loginAdmin()" class="w-full bg-red-700 text-white py-4 rounded-xl font-black uppercase shadow-lg">BUKA PANEL</button>
+            <button onclick="document.getElementById('loginModal').classList.add('hidden')" class="mt-4 text-gray-400 font-bold text-[10px] uppercase">Batal</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-10 text-center">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook fa-lg"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-youtube fa-lg"></i></a>
+        </div>
+        <p class="text-[9px] font-bold tracking-[0.4em] opacity-40 uppercase">&copy; 2024 BIMBEL KAMI - KELAPA DUA DEPOK</p>
+    </footer>
+
+    <script>
+        // Gunakan Kode: KAMI2024
+        const ACCESS_KEY = "KAMI2024";
+
+        function loginAdmin() {
+            const input = document.getElementById('adminCode').value;
+            if(input === ACCESS_KEY) {
+                document.body.classList.add('is-admin');
+                document.getElementById('loginModal').classList.add('hidden');
+                alert('Panel Admin Aktif!');
+            } else {
+                alert('Kode Akses Salah!');
+            }
+        }
+
+        function handlePendaftaran(e) {
+            e.preventDefault();
+            const nama = document.getElementById('reg-nama').value;
+            const ttl = document.getElementById('reg-ttl').value;
+            const tb = document.getElementById('reg-tinggi').value;
+            const bb = document.getElementById('reg-berat').value;
+            const hp = document.getElementById('reg-hp').value;
+            const prog = document.getElementById('reg-program').value;
+
+            if(!prog) { alert('Silakan pilih program pelatihan!'); return; }
+
+            const teks = `*PENDAFTARAN BIMBEL KAMI*%0A----------------------------%0A👤 *Nama:* ${nama}%0A📅 *TTL:* ${ttl}%0A📏 *TB/BB:* ${tb}cm / ${bb}kg%0A📱 *No. HP:* ${hp}%0A🎯 *Program:* ${prog}%0A----------------------------%0A_Mohon diproses, terima kasih._`;
+            
+            // Redirect ke WhatsApp Admin
+            window.open(`https://wa.me/6281291186392?text=${teks}`, '_blank');
+        }
+
+        function previewImage(event) {
+            const file = event.target.files[0];
+            if(!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(){
+                const grid = document.getElementById('galleryGrid');
+                const div = document.createElement('div');
+                div.className = "relative aspect-square overflow-hidden rounded-xl shadow-md border-2 border-red-700";
+                div.innerHTML = `
+                    <img src="${reader.result}" class="w-full h-full object-cover">
+                    <button onclick="this.parentElement.remove()" class="admin-only absolute top-1 right-1 bg-red-700 text-white w-6 h-6 rounded-full text-[10px] flex items-center justify-center">
+                        <i class="fas fa-trash"></i>
+                    </button>`;
+                grid.prepend(div);
+            };
+            reader.readAsDataURL(file);
+        }
+    </script>
+</body>
+</html>
